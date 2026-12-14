@@ -11,7 +11,9 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=meddiaa&show_icons=true&include_all_commits=true&hide_rank=true&theme=github_dark&hide_border=true" />
+  
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meddiaa&layout=donut&langs_count=5&theme=radical&hide_border=true" />
+
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meddiaa&layout=donut&langs_count=5&theme=github_dark&hide_border=true" />
 </p>
 
