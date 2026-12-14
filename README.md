@@ -21,13 +21,7 @@
   <img width="70%" src="https://streak-stats.demolab.com/?user=meddiaa&theme=default&hide_border=true&ring=ff9800&fire=ff9800&currStreakLabel=ff9800" />
 </p>
 
-## 🔥 GitHub Streak
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=meddiaa&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 <p align="center">
   <i>Building, learning, and improving every day.</i>
