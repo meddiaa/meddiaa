@@ -46,8 +46,8 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=meddiaa&show_icons=true&include_all_commits=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meddiaa&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img width="48%" src="https://raw.githubusercontent.com/meddiaa/meddiaa/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
+  <img width="48%" src="https://raw.githubusercontent.com/meddiaa/meddiaa/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages" />
 </p>
 
 <p align="center">
