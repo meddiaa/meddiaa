@@ -1,38 +1,63 @@
+<div align="center">
 
 # Hi 👋, I'm Diaa Eddine
 
-### Computer Science Student | Software Engineering | AI Engineering
+**Computer Science Student at ESI Algiers | Software & AI Engineering**
 
-- 🎓 Computer Science student at ESI Algiers.
-- 💻 Interested in Software Engineering and Artificial Intelligence.
-
----
-
-## 🛠️ Languages and Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql,postgres,git,linux,vscode,figma" />
+<p>
+  <a href="https://github.com/meddiaa">
+    <img src="https://img.shields.io/badge/GitHub-meddiaa-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/arbi-mohamed-diaa-eddine-879583342/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mm_arbi@esi.dz">
+    <img src="https://img.shields.io/badge/Email-mm__arbi%40esi.dz-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=meddiaa&show_icons=true&include_all_commits=true&hide_rank=true&theme=github_dark&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meddiaa&layout=donut&langs_count=5&theme=radical&hide_border=true" />
-</p>
+</div>
 
 ---
 
-## 🔥 GitHub Streak
+### 👨‍💻 About Me
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=meddiaa&theme=default&hide_border=true&ring=ff9800&fire=ff9800&currStreakLabel=ff9800" />
-</p>
+- 🎓 Computer Science student at **ESI Algiers** (École Nationale Supérieure d'Informatique).
+- 💻 Focused on **Software Engineering** and **Artificial Intelligence**.
+- 🚀 Building, learning, and improving every day.
+- 📫 Feel free to reach out for collaborations, projects, or just a chat!
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**  
+<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css&theme=dark" />
+
+**Databases & Tools**  
+<img src="https://skillicons.dev/icons?i=postgres,mysql,git,linux,vscode,figma&theme=dark" />
+
+</div>
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="175em" src="https://github-readme-stats.vercel.app/api?username=meddiaa&show_icons=true&include_all_commits=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meddiaa&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com/?user=meddiaa&theme=tokyonight&hide_border=true&background=0D1117" />
+
+</div>
 
 ---
 
 <p align="center">
-  <i>Building, learning, and improving every day.</i>
+  <i>"Building, learning, and improving every day."</i>
 </p>
