@@ -45,16 +45,14 @@
 
 ### 📊 GitHub Analytics
 
-<div align="center">
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=meddiaa&show_icons=true&include_all_commits=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meddiaa&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</p>
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=meddiaa&show_icons=true&include_all_commits=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meddiaa&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-
-<br/>
-
-<img width="65%" src="https://streak-stats.demolab.com/?user=meddiaa&theme=tokyonight&hide_border=true&background=0D1117" />
-
-</div>
+<p align="center">
+  <img width="65%" src="https://streak-stats.demolab.com/?user=meddiaa&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</p>
 
 ---
 
